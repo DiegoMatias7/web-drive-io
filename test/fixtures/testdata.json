@@ -1,0 +1,87 @@
+{
+  "loginTestData": [
+    {
+      "username": "tomsmith",
+      "password": "SuperSecretPassword!",
+      "expectedResult": "success",
+      "description": "Valid credentials"
+    },
+    {
+      "username": "invaliduser",
+      "password": "wrongpassword",
+      "expectedResult": "error",
+      "description": "Invalid credentials"
+    },
+    {
+      "username": "tomsmith",
+      "password": "wrongpassword",
+      "expectedResult": "error",
+      "description": "Correct username, wrong password"
+    },
+    {
+      "username": "invaliduser",
+      "password": "SuperSecretPassword!",
+      "expectedResult": "error",
+      "description": "Wrong username, correct password"
+    }
+  ],
+  "signupTestData": [
+    {
+      "fullName": "John Doe",
+      "username": "johndoe123",
+      "email": "john@example.com",
+      "password": "SecurePass123!",
+      "confirmPassword": "SecurePass123!",
+      "expectedResult": "success"
+    },
+    {
+      "fullName": "Jane Smith",
+      "username": "janesmith",
+      "email": "jane@example.com",
+      "password": "JanePass456!",
+      "confirmPassword": "DifferentPass",
+      "expectedResult": "error",
+      "expectedError": "passwordMismatch"
+    },
+    {
+      "fullName": "Bob Wilson",
+      "username": "tomsmith",
+      "email": "bob@example.com",
+      "password": "BobPass789!",
+      "confirmPassword": "BobPass789!",
+      "expectedResult": "error",
+      "expectedError": "userAlreadyExists"
+    }
+  ],
+  "formTestData": [
+    {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "1234567890",
+      "address": "123 Main St",
+      "city": "Springfield",
+      "country": "USA",
+      "expectedResult": "success"
+    },
+    {
+      "name": "Jane Smith",
+      "email": "invalid-email",
+      "phone": "0987654321",
+      "address": "456 Oak Ave",
+      "city": "Shelbyville",
+      "country": "USA",
+      "expectedResult": "error",
+      "expectedError": "invalidEmail"
+    },
+    {
+      "name": "",
+      "email": "test@example.com",
+      "phone": "5555555555",
+      "address": "789 Pine Rd",
+      "city": "Capital City",
+      "country": "USA",
+      "expectedResult": "error",
+      "expectedError": "requiredField"
+    }
+  ]
+}

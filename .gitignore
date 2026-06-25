@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+yarn.lock
+
+# Reports
+reports/
+allure-results/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Test artifacts
+screenshots/
+logs/
+*.log
+
+# Build output
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+
+# App files (if not in repo)
+apps/
+*.apk
+*.ipa
+
+# Configuration overrides
+wdio.conf.local.js
